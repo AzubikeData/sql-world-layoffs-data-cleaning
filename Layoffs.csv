@@ -1,0 +1,70 @@
+﻿Company,Industry,Country,City,Layoff_Date,Employees_Laid_Off,Percentage_Laid_Off,Stage
+TechNova,Technology,USA,San Francisco,1/15/2023,120,0.25,Series B
+TechNova,Technology,USA,San Francisco,1/15/2023,120,0.25,Series B
+TechNova,Technology,USA,San Francisco,1/15/2023,120,0.25,Series B
+HealthPlus,Healthcare,USA,New York,2/10/2023,80,0.15,Series C
+HealthPlus,Healthcare,USA,New York,2/10/2023,80,0.15,Series C
+FinEdge,Finance,UK,London,3/5/2023,60,0.1,Series A
+FinEdge,Finance,UK,London,3/5/2023,60,0.1,Series A
+RetailHub,Retail,USA,Chicago,1/20/2023,45,0.12,Seed
+RetailHub,Retail,USA,Chicago,1/20/2023,45,0.12,Seed
+EduSmart,Education,India,Bangalore,2/18/2023,100,0.3,Series B
+EduSmart,Education,India,Bangalore,2/18/2023,100,0.3,Series B
+CloudCore,Technology,USA,Austin,3/12/2023,150,0.4,Series C
+CloudCore,Technology,USA,Austin,3/12/2023,150,0.4,Series C
+GreenEnergy,Energy,Germany,Berlin,1/30/2023,70,0.18,Series A
+GreenEnergy,Energy,Germany,Berlin,1/30/2023,70,0.18,Series A
+Foodies,Food,Canada,Toronto,2/22/2023,55,0.14,Seed
+Foodies,Food,Canada,Toronto,2/22/2023,55,0.14,Seed
+TravelX,Travel,USA,Los Angeles,3/1/2023,200,0.5,Series D
+TravelX,Travel,USA,Los Angeles,3/1/2023,200,0.5,Series D
+MediaWorks,Media,UK,Manchester,1/25/2023,90,0.22,Series B
+MediaWorks,Media,UK,Manchester,1/25/2023,90,0.22,Series B
+AutoDrive,Automotive,Germany,Munich,2/5/2023,110,0.28,Series C
+AutoDrive,Automotive,Germany,Munich,2/5/2023,110,0.28,Series C
+PayWave,Finance,USA,San Jose,3/8/2023,75,0.16,Series B
+PayWave,Finance,USA,San Jose,3/8/2023,75,0.16,Series B
+AdSpark,Marketing,USA,Boston,1/18/2023,40,0.1,Seed
+AdSpark,Marketing,USA,Boston,1/18/2023,40,0.1,Seed
+BuildRight,Construction,USA,Dallas,2/12/2023,95,0.2,Series A
+BuildRight,Construction,USA,Dallas,2/12/2023,95,0.2,Series A
+GameForge,Gaming,Japan,Tokyo,3/15/2023,130,0.35,Series C
+GameForge,Gaming,Japan,Tokyo,3/15/2023,130,0.35,Series C
+ShopEase,Ecommerce,India,Mumbai,1/28/2023,160,0.45,Series D
+ShopEase,Ecommerce,India,Mumbai,1/28/2023,160,0.45,Series D
+BioGenix,Biotech,USA,San Diego,2/25/2023,50,0.12,Series B
+BioGenix,Biotech,USA,San Diego,2/25/2023,50,0.12,Series B
+CryptoNet,Crypto,USA,Miami,3/18/2023,210,0.55,Series C
+CryptoNet,Crypto,USA,Miami,3/18/2023,210,0.55,Series C
+LogiChain,Logistics,Netherlands,Amsterdam,1/22/2023,65,0.17,Series A
+LogiChain,Logistics,Netherlands,Amsterdam,1/22/2023,65,0.17,Series A
+VisionAI,AI,USA,Seattle,2/14/2023,140,0.33,Series C
+VisionAI,AI,USA,Seattle,2/14/2023,140,0.33,Series C
+AgroLife,Agriculture,Brazil,Sao Paulo,3/2/2023,85,0.19,Series B
+AgroLife,Agriculture,Brazil,Sao Paulo,3/2/2023,85,0.19,Series B
+SecureIT,Cybersecurity,USA,Arlington,1/17/2023,60,0.15,Series A
+SecureIT,Cybersecurity,USA,Arlington,1/17/2023,60,0.15,Series A
+UrbanStay,Hospitality,France,Paris,2/8/2023,105,0.27,Series B
+UrbanStay,Hospitality,France,Paris,2/8/2023,105,0.27,Series B
+NanoTech,Technology,South Korea,Seoul,3/10/2023,125,0.31,Series C
+NanoTech,Technology,South Korea,Seoul,3/10/2023,125,0.31,Series C
+EduSmart,Education,India,Bangalore,2/18/2023,100,0.3,Series B
+EduSmart,Education,India,Bangalore,2/18/2023,100,0.3,Series B
+TechNova,Technology,USA,San Francisco,1/15/2023,120,0.25,Series B
+TechNova,Technology,USA,San Francisco,1/15/2023,120,0.25,Series B
+CloudCore,Technology,USA,Austin,3/12/2023,150,0.4,Series C
+CloudCore,Technology,USA,Austin,3/12/2023,150,0.4,Series C
+HealthPlus,Healthcare,USA,New York,2/10/2023,80,0.15,Series C
+HealthPlus,Healthcare,USA,New York,2/10/2023,80,0.15,Series C
+RetailHub,Retail,USA,Chicago,1/20/2023,45,0.12,Seed
+RetailHub,Retail,USA,Chicago,1/20/2023,45,0.12,Seed
+FinEdge,Finance,UK,London,3/5/2023,60,0.1,Series A
+FinEdge,Finance,UK,London,3/5/2023,60,0.1,Series A
+MediaWorks,Media,UK,Manchester,1/25/2023,90,0.22,Series B
+MediaWorks,Media,UK,Manchester,1/25/2023,90,0.22,Series B
+TravelX,Travel,USA,Los Angeles,3/1/2023,200,0.5,Series D
+TravelX,Travel,USA,Los Angeles,3/1/2023,200,0.5,Series D
+Foodies,Food,Canada,Toronto,2/22/2023,55,0.14,Seed
+Foodies,Food,Canada,Toronto,2/22/2023,55,0.14,Seed
+GreenEnergy,Energy,Germany,Berlin,1/30/2023,70,0.18,Series A
+GreenEnergy,Energy,Germany,Berlin,1/30/2023,70,0.18,Series A
